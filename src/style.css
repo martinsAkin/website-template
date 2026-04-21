@@ -1,0 +1,58 @@
+/* customer review */
+.star-display{
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ color: yellow;
+}
+
+/* the parent containers are in component.css */
+.customer-reviews{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  height: max-content;
+  width: 100%;
+}
+
+.review{
+  padding: 2rem;
+  border: 1px gainsboro;
+  border-radius: 20px;
+  box-shadow: 2px 2px 5px gray;
+  max-width: max-content;
+
+  h4{
+   font-weight: 800; 
+  }
+
+  p{
+    font-size: medium;
+    color: gray;
+    margin-top: 1rem;
+  }
+}
+
+@media(min-width: 320px) and (max-width:768px){
+  .customer-reviews{
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .review{
+    padding: 2rem;
+    border: 1px gainsboro;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px gray;
+    max-width: max-content;
+
+    h4{
+    font-weight: 800; 
+    }
+
+    p{
+      font-size: medium;
+      color: gray;
+      margin-top: 1rem;
+    }
+  } 
+}
